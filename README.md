@@ -1,44 +1,86 @@
-# Hi, I'm Manaswi Jampani! 👋
+<div align="center">
 
-### Aspiring RTL Design Engineer | Aspiring SoC Design Engineer | VLSI Enthusiast
+# 👩🏻‍💻 Hi, I'm Manaswi Jampani!
 
-🎓 Electronics and Communication Engineering Student
+### Aspiring RTL Design Engineer | SoC Design Engineer
 
-I'm passionate about **VLSI Design, Digital Electronics, Semiconductor Technology, and Problem Solving**. My goal is to build a career in RTL Design and SoC Design Engineering.
+*Dream • Design • Innovate*
 
-### 💻 Technical Interests
+Building my journey in VLSI, Digital Design and Semiconductor Technology.
 
-- VLSI Design & Digital Electronics
-- Verilog HDL & SystemVerilog
-- RTL Design & SoC Architecture
-- FPGA Design using Xilinx Vivado
-- Data Structures & Algorithms
-- C Programming
-
-### 🚀 Projects
-
-- 8-bit ALU Design using Verilog and FPGA
-- Smart Energy Monitoring System
-- IoT-Based Industrial Monitoring and Bearing Condition Monitoring System
-
-### 📚 Currently Learning
-
-- Advanced Verilog and SystemVerilog
-- RTL Design Concepts
-- Digital System Design
-- SoC Architecture
-- Data Structures and Algorithms
-
-### 💡 Coding Profiles
-
-- [LeetCode](https://leetcode.com/u/manaswi_2007/)
-- [GitHub](https://github.com/manaswi2007)
-- [LinkedIn](https://www.linkedin.com/in/manaswi-jampani-7470a3324/)
-
-### 🎯 Career Goal
-
-To become a skilled **RTL Design Engineer / SoC Design Engineer** and contribute to innovative semiconductor technologies.
+</div>
 
 ---
 
-⭐ *Dream • Design • Innovate*
+## 💜 About Me
+
+- 🎓 Electronics and Communication Engineering Student.
+- 💻 Passionate about VLSI and Semiconductor Technology.
+- 🔬 Interested in RTL Design, SoC Architecture and Digital Design.
+- ⚡ Exploring Verilog HDL and FPGA implementation using Xilinx Vivado.
+- 🧩 Practicing Data Structures and Algorithms using C.
+- 🚀 Building hardware projects and solving LeetCode problems.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | C, Python |
+| Hardware Description | Verilog HDL |
+| VLSI | Digital Design, RTL Design |
+| FPGA | Xilinx Vivado, Basys 3 |
+| Core Subjects | Digital Electronics, MPMC |
+| Problem Solving | Data Structures & Algorithms |
+
+---
+
+## 🔬 VLSI & Hardware Projects
+
+| Project | Description | Tools |
+|---|---|---|
+| 8-bit ALU Design | Arithmetic and Logical Unit implementation | Verilog, Vivado, Basys 3 |
+| Digital Logic Design | Combinational and Sequential circuits | Verilog |
+| Smart Energy Monitoring | Household appliance energy monitoring | ESP32, Sensors |
+
+---
+
+## 💻 LeetCode Journey
+
+Consistently solving coding problems to strengthen my problem-solving skills.
+
+- Language: C
+- Focus: Arrays, Strings, Linked Lists, Binary Search, Trees, Dynamic Programming and more.
+
+🔗 [Visit My LeetCode Profile](https://leetcode.com/u/manaswi_2007/)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=manaswi2007&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manaswi2007&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+- 💼 LinkedIn: [Manaswi Jampani](https://www.linkedin.com/in/manaswi-jampani-7470a3324/)
+- 💻 GitHub: [manaswi2007](https://github.com/manaswi2007)
+- 🧩 LeetCode: [manaswi_2007](https://leetcode.com/u/manaswi_2007/)
+
+---
+
+<div align="center">
+
+### ✨ Turning Logic into Hardware, One Circuit at a Time.
+
+**Keep Learning | Keep Building | Keep Growing 💜**
+
+</div>
