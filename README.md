@@ -1,120 +1,98 @@
 <div align="center">
 
-# 👩🏻‍💻 Hi, I'm Manaswi Jampani!
+# MANASWI-SoC
 
 ### Aspiring RTL Design Engineer | SoC Design Engineer
 
+**DATASHEET · Rev. 2028 · Preliminary**
+
 *Dream • Design • Innovate*
-
-`SPEC ➜ RTL ➜ SIMULATE ➜ SYNTHESIZE ➜ FPGA`
-
-Building my journey in VLSI, Digital Design and Semiconductor Technology.
 
 </div>
 
 ---
 
-## 💜 `module about_me`
+## 1. General Description
 
-```verilog
-module manaswi (
-    input  wire curiosity,
-    input  wire clk,
-    output reg  innovation
-);
-    // Electronics and Communication Engineering student
-    // Interests: RTL Design | SoC Architecture | Digital Design
-    // Exploring: Verilog HDL and FPGA implementation on Xilinx Vivado
-    // Practising: Data Structures and Algorithms in C
+MANASWI-SoC (Manaswi Jampani 👩🏻‍💻) is an Electronics and Communication Engineering student building a journey in VLSI, Digital Design and Semiconductor Technology.
 
-    always @(posedge clk)
-        innovation <= curiosity;   // Dream • Design • Innovate
-endmodule
-```
+## 2. Features
 
----
+- 🔬 RTL Design, SoC Architecture and Digital Design interests
+- ⚡ Verilog HDL with FPGA implementation on Xilinx Vivado and Basys 3
+- 🧩 Data Structures and Algorithms in C
+- 📚 Core: Digital Electronics, MPMC
+- 🚀 Actively building hardware projects and solving LeetCode problems
 
-## 🧩 Block Diagram of Me
+## 3. Block Diagram
 
 ```mermaid
 flowchart LR
-    A[Digital Electronics] --> B[Verilog HDL]
-    M[MPMC] --> D
-    B --> C[RTL Design]
-    C --> F[FPGA: Vivado + Basys 3]
-    C --> D[SoC Architecture]
-    E[C + DSA] --> D
+    subgraph SoC[MANASWI-SoC]
+        CORE[RTL Design Core]
+        DE[Digital Electronics] --> CORE
+        HDL[Verilog HDL] --> CORE
+        MP[MPMC] --> CORE
+        DSA[C + DSA Unit] --> CORE
+    end
+    CORE --> FPGA[FPGA: Vivado + Basys 3]
+    CORE --> GOAL[SoC Design]
 ```
 
----
+## 4. Pin Description
 
-## 📌 Pinout (Technical Skills)
+| Pin | Name | Type | Description |
+|:---:|---|:---:|---|
+| 1 | `LANG` | I/O | C, Python |
+| 2 | `HDL` | OUT | Verilog HDL |
+| 3 | `VLSI` | I/O | Digital Design, RTL Design |
+| 4 | `FPGA` | OUT | Xilinx Vivado, Basys 3 |
+| 5 | `CORE` | IN | Digital Electronics, MPMC |
+| 6 | `DSA` | I/O | Data Structures and Algorithms |
 
-| Pin | Signal | Connected To |
-|---|---|---|
-| `P1` | Programming | C, Python |
-| `P2` | Hardware Description | Verilog HDL |
-| `P3` | VLSI | Digital Design, RTL Design |
-| `P4` | FPGA | Xilinx Vivado, Basys 3 |
-| `P5` | Core Subjects | Digital Electronics, MPMC |
-| `P6` | Problem Solving | Data Structures & Algorithms |
+## 5. Application Circuits (Projects)
 
----
+| Ref | Application | Function | Built With |
+|:---:|---|---|---|
+| AN-01 | 8-bit ALU Design | Arithmetic and logic unit implementation | Verilog, Vivado, Basys 3 |
+| AN-02 | Digital Logic Design | Combinational and sequential circuits | Verilog |
+| AN-03 | Smart Energy Monitoring | Household appliance energy monitoring | ESP32, Sensors |
 
-## 🔬 IP Library (VLSI & Hardware Projects)
-
-| IP Block | Function | Built With |
-|---|---|---|
-| 🧮 **8-bit ALU** | Arithmetic and logic unit implementation | Verilog, Vivado, Basys 3 |
-| 🔀 **Digital Logic Design** | Combinational and sequential circuits | Verilog |
-| 🔌 **Smart Energy Monitoring** | Household appliance energy monitoring | ESP32, Sensors |
-
----
-
-## 💻 LeetCode Testbench
-
-Consistently solving coding problems to strengthen my problem-solving skills, in **C**.
-
-```text
-[RUN ] Arrays
-[RUN ] Strings
-[RUN ] Linked Lists
-[RUN ] Binary Search
-[RUN ] Trees
-[RUN ] Dynamic Programming
-[....] Simulation still running, more test cases loading
-```
-
-🔗 [Visit My LeetCode Profile](https://leetcode.com/u/manaswi_2007/)
-
----
-
-## 📊 Waveforms (GitHub Statistics)
+## 6. Typical Characteristics
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=manaswi2007&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats"/>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manaswi2007&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages"/>
 
 </div>
 
----
+**Test condition:** LeetCode in C (Arrays, Strings, Linked Lists, Binary Search, Trees, Dynamic Programming and more)
 
-## 🌐 I/O Ports (Connect With Me)
+## 7. Revision History
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manaswi_Jampani-7B2CBF?style=for-the-badge)](https://www.linkedin.com/in/manaswi-jampani-7470a3324/)
-[![GitHub](https://img.shields.io/badge/GitHub-manaswi2007-5A189A?style=for-the-badge&logo=github)](https://github.com/manaswi2007)
-[![LeetCode](https://img.shields.io/badge/LeetCode-manaswi__2007-9D4EDD?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/manaswi_2007/)
+| Rev | Year | Change |
+|:---:|:---:|---|
+| 2024 | 2024 | Initial release: began B.Tech ECE at SRM University-AP |
+| 2025 | 2025 | Added AI Research Internship at IIT Bhubaneswar (Apr–Sep) |
+| 2028 | 2028 | Planned production release: B.Tech graduation |
+
+## 8. Ordering Information
+
+| Channel | Part Number |
+|---|---|
+| 💼 LinkedIn | [Manaswi Jampani](https://www.linkedin.com/in/manaswi-jampani-7470a3324/) |
+| 💻 GitHub | [manaswi2007](https://github.com/manaswi2007) |
+| 🧩 LeetCode | [manaswi_2007](https://leetcode.com/u/manaswi_2007/) |
 
 ---
 
 <div align="center">
 
-### ✨ Turning Logic into Hardware, One Circuit at a Time.
+✨ *Turning Logic into Hardware, One Circuit at a Time.*
 
 **Keep Learning | Keep Building | Keep Growing 💜**
 
-`$finish; // just kidding, still learning`
+<sub>Specifications subject to change as new skills are integrated.</sub>
 
 </div>
