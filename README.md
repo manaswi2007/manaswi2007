@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://github.com/manaswi2007.png" width="160" alt="Manaswi Jampani"/>
+
 # MANASWI-SoC
 
 ### Aspiring RTL Design Engineer | SoC Design Engineer
@@ -57,8 +59,19 @@ flowchart LR
 | AN-01 | 8-bit ALU Design | Arithmetic and logic unit implementation | Verilog, Vivado, Basys 3 |
 | AN-02 | Digital Logic Design | Combinational and sequential circuits | Verilog |
 | AN-03 | Smart Energy Monitoring | Household appliance energy monitoring | ESP32, Sensors |
+| AN-04 | RTOS-Based Industrial Sensor Monitoring | Sensor monitoring | STM32, FreeRTOS, UART/SPI/I2C |
+| AN-05 | Industrial Motor and Bearing Monitoring | Condition monitoring | Embedded system |
+| AN-06 | CAN-Based Vehicle Monitoring | Vehicle monitoring | STM32, CAN |
+| AN-07 | Asynchronous FIFO | Clock domain crossing | Verilog, Vivado, Zynq-7000 |
 
-## 6. Typical Characteristics
+## 6. Field-Tested Operation (Experience)
+
+- **VLSI Intern**, Averaxis Solutions
+- **AI Research Intern**, IIT Bhubaneswar (Apr–Sep 2025)
+- **Internal Affairs Coordinator**, IEEE Student Branch, SRM University-AP
+- **Member**, SRM AP Coding Club
+
+## 7. Typical Characteristics
 
 <div align="center">
 
@@ -69,7 +82,7 @@ flowchart LR
 
 **Test condition:** LeetCode in C (Arrays, Strings, Linked Lists, Binary Search, Trees, Dynamic Programming and more)
 
-## 7. Revision History
+## 8. Revision History
 
 | Rev | Year | Change |
 |:---:|:---:|---|
@@ -77,7 +90,7 @@ flowchart LR
 | 2025 | 2025 | Added AI Research Internship at IIT Bhubaneswar (Apr–Sep) |
 | 2028 | 2028 | Planned production release: B.Tech graduation |
 
-## 8. Ordering Information
+## 9. Ordering Information
 
 | Channel | Part Number |
 |---|---|
