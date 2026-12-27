@@ -2,7 +2,7 @@
 
 <img src="https://github.com/manaswi2007.png" width="160" alt="Manaswi Jampani"/>
 
-# MANASWI-SoC
+# MANASWI JAMPANI
 
 ### Aspiring RTL Design Engineer | SoC Design Engineer
 
@@ -16,7 +16,7 @@
 
 ## 1. General Description
 
-MANASWI-SoC (Manaswi Jampani 👩🏻‍💻) is an Electronics and Communication Engineering student building a journey in VLSI, Digital Design and Semiconductor Technology.
+Manaswi Jampani 👩🏻‍💻 is an Electronics and Communication Engineering student building a journey in VLSI, Digital Design and Semiconductor Technology.
 
 ## 2. Features
 
