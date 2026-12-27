@@ -6,74 +6,106 @@
 
 *Dream • Design • Innovate*
 
+`SPEC ➜ RTL ➜ SIMULATE ➜ SYNTHESIZE ➜ FPGA`
+
 Building my journey in VLSI, Digital Design and Semiconductor Technology.
 
 </div>
 
 ---
 
-## 💜 About Me
+## 💜 `module about_me`
 
-- 🎓 Electronics and Communication Engineering Student.
-- 💻 Passionate about VLSI and Semiconductor Technology.
-- 🔬 Interested in RTL Design, SoC Architecture and Digital Design.
-- ⚡ Exploring Verilog HDL and FPGA implementation using Xilinx Vivado.
-- 🧩 Practicing Data Structures and Algorithms using C.
-- 🚀 Building hardware projects and solving LeetCode problems.
+```verilog
+module manaswi (
+    input  wire curiosity,
+    input  wire clk,
+    output reg  innovation
+);
+    // Electronics and Communication Engineering student
+    // Interests: RTL Design | SoC Architecture | Digital Design
+    // Exploring: Verilog HDL and FPGA implementation on Xilinx Vivado
+    // Practising: Data Structures and Algorithms in C
 
----
-
-## 🛠️ Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Programming | C, Python |
-| Hardware Description | Verilog HDL |
-| VLSI | Digital Design, RTL Design |
-| FPGA | Xilinx Vivado, Basys 3 |
-| Core Subjects | Digital Electronics, MPMC |
-| Problem Solving | Data Structures & Algorithms |
+    always @(posedge clk)
+        innovation <= curiosity;   // Dream • Design • Innovate
+endmodule
+```
 
 ---
 
-## 🔬 VLSI & Hardware Projects
+## 🧩 Block Diagram of Me
 
-| Project | Description | Tools |
+```mermaid
+flowchart LR
+    A[Digital Electronics] --> B[Verilog HDL]
+    M[MPMC] --> D
+    B --> C[RTL Design]
+    C --> F[FPGA: Vivado + Basys 3]
+    C --> D[SoC Architecture]
+    E[C + DSA] --> D
+```
+
+---
+
+## 📌 Pinout (Technical Skills)
+
+| Pin | Signal | Connected To |
 |---|---|---|
-| 8-bit ALU Design | Arithmetic and Logical Unit implementation | Verilog, Vivado, Basys 3 |
-| Digital Logic Design | Combinational and Sequential circuits | Verilog |
-| Smart Energy Monitoring | Household appliance energy monitoring | ESP32, Sensors |
+| `P1` | Programming | C, Python |
+| `P2` | Hardware Description | Verilog HDL |
+| `P3` | VLSI | Digital Design, RTL Design |
+| `P4` | FPGA | Xilinx Vivado, Basys 3 |
+| `P5` | Core Subjects | Digital Electronics, MPMC |
+| `P6` | Problem Solving | Data Structures & Algorithms |
 
 ---
 
-## 💻 LeetCode Journey
+## 🔬 IP Library (VLSI & Hardware Projects)
 
-Consistently solving coding problems to strengthen my problem-solving skills.
+| IP Block | Function | Built With |
+|---|---|---|
+| 🧮 **8-bit ALU** | Arithmetic and logic unit implementation | Verilog, Vivado, Basys 3 |
+| 🔀 **Digital Logic Design** | Combinational and sequential circuits | Verilog |
+| 🔌 **Smart Energy Monitoring** | Household appliance energy monitoring | ESP32, Sensors |
 
-- Language: C
-- Focus: Arrays, Strings, Linked Lists, Binary Search, Trees, Dynamic Programming and more.
+---
+
+## 💻 LeetCode Testbench
+
+Consistently solving coding problems to strengthen my problem-solving skills, in **C**.
+
+```text
+[RUN ] Arrays
+[RUN ] Strings
+[RUN ] Linked Lists
+[RUN ] Binary Search
+[RUN ] Trees
+[RUN ] Dynamic Programming
+[....] Simulation still running, more test cases loading
+```
 
 🔗 [Visit My LeetCode Profile](https://leetcode.com/u/manaswi_2007/)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Waveforms (GitHub Statistics)
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=manaswi2007&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api?username=manaswi2007&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manaswi2007&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manaswi2007&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages"/>
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 I/O Ports (Connect With Me)
 
-- 💼 LinkedIn: [Manaswi Jampani](https://www.linkedin.com/in/manaswi-jampani-7470a3324/)
-- 💻 GitHub: [manaswi2007](https://github.com/manaswi2007)
-- 🧩 LeetCode: [manaswi_2007](https://leetcode.com/u/manaswi_2007/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manaswi_Jampani-7B2CBF?style=for-the-badge)](https://www.linkedin.com/in/manaswi-jampani-7470a3324/)
+[![GitHub](https://img.shields.io/badge/GitHub-manaswi2007-5A189A?style=for-the-badge&logo=github)](https://github.com/manaswi2007)
+[![LeetCode](https://img.shields.io/badge/LeetCode-manaswi__2007-9D4EDD?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/manaswi_2007/)
 
 ---
 
@@ -82,5 +114,7 @@ Consistently solving coding problems to strengthen my problem-solving skills.
 ### ✨ Turning Logic into Hardware, One Circuit at a Time.
 
 **Keep Learning | Keep Building | Keep Growing 💜**
+
+`$finish; // just kidding, still learning`
 
 </div>
